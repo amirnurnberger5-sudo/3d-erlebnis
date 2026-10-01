@@ -1,0 +1,7 @@
+{
+  "name": "lumen",
+  "private": true,
+  "description": "LUMEN – baut src/ zu einer einzigen, offline lauffähigen lumen.html",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "esbuild": "0.24.2", "three": "0.160.0" }
+}
